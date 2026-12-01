@@ -148,15 +148,23 @@ I am also open to research collaboration. Please drop me an email if you are int
 
 <div id="paper-list" data-filter="selected">
 
+{% capture links %}<a class="paper-link-btn" href="https://arxiv.org/abs/2611.35465">preprint</a> <a class="paper-link-btn" href="https://minjung-s.github.io/thinkerbell">website</a>{% endcapture %}
+{% include paper.html badge="Preprint" title="ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing" url="https://arxiv.org/abs/2611.35465" authors="Minjung Shin, Sooyeon Go, Dongseok Shim, Takashi Shibuya, Shusuke Takahashi, Wei-Yao Wang♠, Youngjung Uh, Yuki Mitsufuji" links=links %}
+
+{% capture links %}<a class="paper-link-btn" href="https://arxiv.org/abs/2611.35465">preprint</a>{% endcapture %}
+{% include paper.html badge="Preprint" title="VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding" url="https://arxiv.org/abs/2611.35465" authors="Wei-Yao Wang, Kazuya Tateishi, Takashi Shibuya, Shusuke Takahashi, Yuki Mitsufuji" links=links %}
+
+{% include paper.html selected="false" badge="Preprint" title="Generating Visual Sounds The Hard Way" authors="Kan Jen Cheng, Tingle Li, Yisi Liu, Christian Simon, Zhi Zhong, Koichi Saito, Wei-Yao Wang, Takashi Shibuya, Shusuke Takahashi, Yuki Mitsufuji, Gopala Anumanchipalli" links=links %}
+
 {% include paper.html selected="false" badge="Preprint" title="Neural Audio-Visual Chords: A Multimodal Framework for Temporally and Spatially Aligned Sound Generation from Visual Cues" authors="Christian Simon, Wei-Yao Wang, Dongseok Shim, Kazuki Shimada, Masato Ishii, Takashi Shibuya, Shusuke Takahashi, Yuki Mitsufuji" %}
 
-{% capture links %}<a class="paper-link-btn" href="https://arxiv.org/abs/2608.27044">preprint</a> <a class="paper-link-btn" href="https://wywywang.github.io/omniue-demo/">website</a>{% endcapture %}
+{% capture links %}<a class="paper-link-btn" href="https://arxiv.org/abs/2608.27044">paper</a> <a class="paper-link-btn" href="https://wywywang.github.io/omniue-demo/">website</a>{% endcapture %}
 {% include paper.html badge="NeurIPS 2026" title="Omni-Interactive Universal Embedder" url="https://arxiv.org/abs/2608.27044" authors="Wei-Yao Wang, Kazuya Tateishi, Shuyang Cui, Christian Simon, Takashi Shibuya, Shusuke Takahashi, Yuki Mitsufuji" links=links %}
 
-{% capture links %}<a class="paper-link-btn" href="https://arxiv.org/abs/2510.15543">preprint</a>{% endcapture %}
+{% capture links %}<a class="paper-link-btn" href="https://arxiv.org/abs/2510.15543">paper</a>{% endcapture %}
 {% include paper.html selected="false" badge="EMNLP 2026" award="Oral" title="MCA: Modality Composition Awareness for Robust Composed Multimodal Retrieval" url="https://arxiv.org/abs/2510.15543" authors="Qiyu Wu, Shuyang Cui, Satoshi Hayakawa, Wei-Yao Wang, Hiromi Wakaki, Yuki Mitsufuji" links=links %}
 
-{% capture links %}<a class="paper-link-btn" href="https://arxiv.org/abs/2510.15306v1">preprint</a>{% endcapture %}
+{% capture links %}<a class="paper-link-btn" href="https://arxiv.org/abs/2510.15306v1">paper</a>{% endcapture %}
 {% include paper.html selected="false" badge="KDD 2026" title="WebGen-V Bench: Structured Representation for Enhancing Visual Design in LLM-based Web Generation and Evaluation" url="https://arxiv.org/abs/2510.15306v1" authors="Kuang-Da Wang, Zhao Wang, Wei-Yao Wang♠, Yotaro Shimose, Shingo Takamatsu" links=links %}
 
 {% capture links %}<a class="paper-link-btn" href="https://icml.cc/virtual/2026/poster/62292">paper</a>{% endcapture %}
