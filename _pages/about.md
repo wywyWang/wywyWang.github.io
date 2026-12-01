@@ -151,7 +151,7 @@ I am also open to research collaboration. Please drop me an email if you are int
 {% capture links %}<a class="paper-link-btn" href="https://arxiv.org/abs/2611.35465">preprint</a> <a class="paper-link-btn" href="https://minjung-s.github.io/thinkerbell">website</a>{% endcapture %}
 {% include paper.html badge="Preprint" title="ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing" url="https://arxiv.org/abs/2611.35465" authors="Minjung Shin, Sooyeon Go, Dongseok Shim, Takashi Shibuya, Shusuke Takahashi, Wei-Yao Wang♠, Youngjung Uh, Yuki Mitsufuji" links=links %}
 
-{% capture links %}<a class="paper-link-btn" href="https://arxiv.org/abs/2611.35465">preprint</a>{% endcapture %}
+{% capture links %}<a class="paper-link-btn" href="https://arxiv.org/abs/2611.35465">preprint</a> <a class="paper-link-btn" href="https://wywywang.github.io/VideoNPC-demo/">website</a>{% endcapture %}
 {% include paper.html badge="Preprint" title="VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding" url="https://arxiv.org/abs/2611.35465" authors="Wei-Yao Wang, Kazuya Tateishi, Takashi Shibuya, Shusuke Takahashi, Yuki Mitsufuji" links=links %}
 
 {% include paper.html selected="false" badge="Preprint" title="Generating Visual Sounds The Hard Way" authors="Kan Jen Cheng, Tingle Li, Yisi Liu, Christian Simon, Zhi Zhong, Koichi Saito, Wei-Yao Wang, Takashi Shibuya, Shusuke Takahashi, Yuki Mitsufuji, Gopala Anumanchipalli" links=links %}
