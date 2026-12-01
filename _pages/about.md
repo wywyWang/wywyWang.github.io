@@ -221,7 +221,7 @@ I am also open to research collaboration. Please drop me an email if you are int
 {% include paper.html selected="false" badge="PAKDD 2024" title="Look Around! A Neighbor Relation Graph Learning Framework for Real Estate Appraisal" url="https://arxiv.org/abs/2212.12190" authors="Chih-Chia Li, Wei-Yao Wang, Wei-Wei Du, Wen-Chih Peng" links=links %}
 
 {% capture links %}<a class="paper-link-btn" href="https://aclanthology.org/2024.eacl-long.92/">paper</a>{% endcapture %}
-{% include paper.html badge="EACL 2024" title="Style-News: Incorporating Stylized News Generation and Adversarial Verification for Neural Fake News Detection" url="https://aclanthology.org/2024.eacl-long.92/" authors="Wei-Yao Wang, Yu-Chieh Chang, Wen-Chih Peng" links=links %}
+{% include paper.html selected="false" badge="EACL 2024" title="Style-News: Incorporating Stylized News Generation and Adversarial Verification for Neural Fake News Detection" url="https://aclanthology.org/2024.eacl-long.92/" authors="Wei-Yao Wang, Yu-Chieh Chang, Wen-Chih Peng" links=links %}
 
 {% capture links %}<a class="paper-link-btn" href="https://ojs.aaai.org/index.php/AAAI/article/view/27772">paper</a>{% endcapture %}
 {% include paper.html selected="false" badge="AAAI 2024" title="Root Cause Analysis In Microservice Using Neural Granger Causal Discovery" url="https://ojs.aaai.org/index.php/AAAI/article/view/27772" authors="Zheng-Ming Lin, Ching Chang, Wei-Yao Wang, Kuang-Da Wang, Wen-Chih Peng" links=links %}
@@ -242,7 +242,7 @@ I am also open to research collaboration. Please drop me an email if you are int
 {% include paper.html selected="false" badge="CIKM 2023" title="DoRA: Domain-Based Self-Supervised Learning Framework for Low-Resource Real Estate Appraisal" url="https://dl.acm.org/doi/10.1145/3583780.3615470" authors="Wei-Wei Du, Wei-Yao Wang♠, Wen-Chih Peng" links=links %}
 
 {% capture links %}<a class="paper-link-btn" href="https://dl.acm.org/doi/10.1145/3580305.3599906">paper</a>{% endcapture %}
-{% include paper.html badge="KDD 2023" title="ShuttleSet: A Human-Annotated Stroke-Level Singles Dataset for Badminton Tactical Analysis" url="https://dl.acm.org/doi/10.1145/3580305.3599906" authors="Wei-Yao Wang, Yung Chang Huang, Tsi-Ui Ik, Wen-Chih Peng" links=links %}
+{% include paper.html selected="false" badge="KDD 2023" title="ShuttleSet: A Human-Annotated Stroke-Level Singles Dataset for Badminton Tactical Analysis" url="https://dl.acm.org/doi/10.1145/3580305.3599906" authors="Wei-Yao Wang, Yung Chang Huang, Tsi-Ui Ik, Wen-Chih Peng" links=links %}
 
 {% capture links %}<a class="paper-link-btn" href="https://ojs.aaai.org/index.php/AAAI/article/view/25855">paper</a>{% endcapture %}
 {% include paper.html selected="false" badge="AAAI 2023" title="Where Will Players Move Next? Dynamic Graphs and Hierarchical Fusion for Movement Forecasting in Badminton" url="https://ojs.aaai.org/index.php/AAAI/article/view/25855" authors="Kai-Shiang Chang, Wei-Yao Wang♠, Wen-Chih Peng" links=links %}
