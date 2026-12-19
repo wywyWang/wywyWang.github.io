@@ -161,7 +161,7 @@ I am also open to research collaboration. Please drop me an email if you are int
 <div id="paper-list" data-filter="selected">
 
 {% capture links %}<a class="paper-link-btn" href="https://arxiv.org/abs/2611.33957">preprint</a> <a class="paper-link-btn" href="https://kjm981995.github.io/RefMix">website</a>{% endcapture %}
-{% include paper.html badge="Preprint" title="RefMix: Expanding Endpoint Proposals for Diversity-Preserving Reward Fine-Tuning" url="https://arxiv.org/abs/2611.33957" authors="Jaemin Kim, Christian Simon, Dongseok Shim, Wei-Yao Wang, Qiyu Wu, Masato Ishii, Shusuke Takahashi, Jong Chul Ye, Yuki Mitsufuji" links=links %}
+{% include paper.html selected="false" badge="Preprint" title="RefMix: Expanding Endpoint Proposals for Diversity-Preserving Reward Fine-Tuning" url="https://arxiv.org/abs/2611.33957" authors="Jaemin Kim, Christian Simon, Dongseok Shim, Wei-Yao Wang, Qiyu Wu, Masato Ishii, Shusuke Takahashi, Jong Chul Ye, Yuki Mitsufuji" links=links %}
 
 {% capture links %}<a class="paper-link-btn" href="https://arxiv.org/abs/2611.35465">preprint</a> <a class="paper-link-btn" href="https://minjung-s.github.io/thinkerbell">website</a>{% endcapture %}
 {% include paper.html badge="Preprint" title="ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing" url="https://arxiv.org/abs/2611.35465" authors="Minjung Shin, Sooyeon Go, Dongseok Shim, Takashi Shibuya, Shusuke Takahashi, Wei-Yao Wang♠, Youngjung Uh, Yuki Mitsufuji" links=links %}
