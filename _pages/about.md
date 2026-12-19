@@ -10,7 +10,7 @@ redirect_from:
 
 <span class="anchor" id="about-me"></span>
 
-My name is Wei-Yao Wang. I am a research scientist in the **[Creative AI Lab](https://sony.github.io/creativeai/)** at Sony, working on **interactive multimodal models for content creation, spanning omni‑modal LLMs/embedders, video generation/editing, and agentic understanding**. I received my Ph.D. and BS degrees from National Yang Ming Chiao Tung University and National Chiao Tung University in Taiwan respectively, advised by [Prof. Wen-Chih Peng](https://sites.google.com/site/wcpeng/wcpeng). During my academic journey, I served as a visiting researcher at the ScAi lab advised by [Prof. Wei Wang](https://web.cs.ucla.edu/~weiwang/) at the University of California, Los Angeles. I was a research intern at [Document AI](https://www.microsoft.com/en-us/research/project/document-ai/overview/) in Microsoft in Seattle and Microsoft AI R&D Center in Taipei advised by [Paul Hsu](https://www.microsoft.com/en-us/research/people/paulhsu/), working on **low-resource field extractions from multi-modal documents with LLMs**.
+My name is Wei-Yao Wang. I am a Senior Research Scientist at Appier AI Research, working on **post-training and agentic VLMs for multimodal creative applications**. I was a research scientist in the **[Creative AI Lab](https://sony.github.io/creativeai/)** at Sony, working on **interactive multimodal models for content creation, spanning omni‑modal LLMs/embedders, video generation/editing, and agentic understanding**. I received my Ph.D. and BS degrees from National Yang Ming Chiao Tung University and National Chiao Tung University in Taiwan respectively, advised by [Prof. Wen-Chih Peng](https://sites.google.com/site/wcpeng/wcpeng). During my academic journey, I served as a visiting researcher at the ScAi lab advised by [Prof. Wei Wang](https://web.cs.ucla.edu/~weiwang/) at the University of California, Los Angeles. I was a research intern at [Document AI](https://www.microsoft.com/en-us/research/project/document-ai/overview/) in Microsoft in Seattle and Microsoft AI R&D Center in Taipei advised by [Paul Hsu](https://www.microsoft.com/en-us/research/people/paulhsu/), working on **low-resource field extractions from multi-modal documents with LLMs**.
 
 My research intersts include Interactive Omnimodal Models; Multimodal LLMs; LLM Agents; Multimodal Representation Learning; Video Generation & Understanding; and Creative AI; which has been published more than 40+ papers in international journals and major peer-reviewed conference proceedings (e.g., ICLR, NeurPS, ICML, CVPR, KDD, AAAI, ACL, EMNLP), including multiple best paper awards. I serve as the [Chair of the Creative AI Track at NeurIPS-26](https://neurips.cc/Conferences/2026/Committees), and the (S)ACs and program committees of international conferences including ICLR, ICCV, AAAI, ACL ARR, KDD, IJCAI, CIKM, and PAKDD and workshop organizers ([GenProCC@NeurIPS-25](https://genprocc.github.io/), [IT4PSS@IJCAI23-24](https://wasn.csie.ncu.edu.tw/workshop/IT4PSS2024.html), [SocialNLP@NAACL-22&TheWebConf-22](https://sites.google.com/view/socialnlp2022/)).
 
@@ -31,11 +31,23 @@ I am also open to research collaboration. Please drop me an email if you are int
     <div class="tl-card tl-card--exp">
       <div class="tl-icon" aria-hidden="true"><i class="fas fa-briefcase"></i></div>
       <div class="tl-body">
+        <div class="tl-org">Appier AI Research</div>
+        <p class="tl-role">Senior Research Scientist</p>
+        <div class="tl-meta">
+          <span class="tl-place"><i class="fas fa-map-marker-alt" aria-hidden="true"></i>Tokyo, Japan</span>
+          <span class="tl-when">Dec. 2026 – Present</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tl-card tl-card--exp">
+      <div class="tl-icon" aria-hidden="true"><i class="fas fa-briefcase"></i></div>
+      <div class="tl-body">
         <div class="tl-org">Sony Group Corporation</div>
         <p class="tl-role">Research Scientist, <a href="https://sony.github.io/creativeai/">Creative AI Lab</a></p>
         <div class="tl-meta">
           <span class="tl-place"><i class="fas fa-map-marker-alt" aria-hidden="true"></i>Tokyo, Japan</span>
-          <span class="tl-when">Sep. 2024 – Present</span>
+          <span class="tl-when">Sep. 2024 – Dec. 2026</span>
         </div>
       </div>
     </div>
@@ -148,15 +160,20 @@ I am also open to research collaboration. Please drop me an email if you are int
 
 <div id="paper-list" data-filter="selected">
 
+{% capture links %}<a class="paper-link-btn" href="https://arxiv.org/abs/2611.33957">preprint</a> <a class="paper-link-btn" href="https://kjm981995.github.io/RefMix">website</a>{% endcapture %}
+{% include paper.html badge="Preprint" title="RefMix: Expanding Endpoint Proposals for Diversity-Preserving Reward Fine-Tuning" url="https://arxiv.org/abs/2611.33957" authors="Jaemin Kim, Christian Simon, Dongseok Shim, Wei-Yao Wang, Qiyu Wu, Masato Ishii, Shusuke Takahashi, Jong Chul Ye, Yuki Mitsufuji" links=links %}
+
 {% capture links %}<a class="paper-link-btn" href="https://arxiv.org/abs/2611.35465">preprint</a> <a class="paper-link-btn" href="https://minjung-s.github.io/thinkerbell">website</a>{% endcapture %}
 {% include paper.html badge="Preprint" title="ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing" url="https://arxiv.org/abs/2611.35465" authors="Minjung Shin, Sooyeon Go, Dongseok Shim, Takashi Shibuya, Shusuke Takahashi, Wei-Yao Wang♠, Youngjung Uh, Yuki Mitsufuji" links=links %}
 
 {% capture links %}<a class="paper-link-btn" href="https://arxiv.org/abs/2611.35465">preprint</a> <a class="paper-link-btn" href="https://wywywang.github.io/VideoNPC-demo/">website</a>{% endcapture %}
 {% include paper.html badge="Preprint" title="VideoNPC: Agentic Navigation with Multimodal Memory and Predictive Control for Long-Video Understanding" url="https://arxiv.org/abs/2611.35465" authors="Wei-Yao Wang, Kazuya Tateishi, Takashi Shibuya, Shusuke Takahashi, Yuki Mitsufuji" links=links %}
 
-{% include paper.html selected="false" badge="Preprint" title="Generating Visual Sounds The Hard Way" authors="Kan Jen Cheng, Tingle Li, Yisi Liu, Christian Simon, Zhi Zhong, Koichi Saito, Wei-Yao Wang, Takashi Shibuya, Shusuke Takahashi, Yuki Mitsufuji, Gopala Anumanchipalli" links=links %}
-
 {% include paper.html selected="false" badge="Preprint" title="Neural Audio-Visual Chords: A Multimodal Framework for Temporally and Spatially Aligned Sound Generation from Visual Cues" authors="Christian Simon, Wei-Yao Wang, Dongseok Shim, Kazuki Shimada, Masato Ishii, Takashi Shibuya, Shusuke Takahashi, Yuki Mitsufuji" %}
+
+{% include paper.html selected="false" badge="ICLR 2027" title="SchedulerFM: Reward-Free Pretraining for Generalizable Job-Shop Scheduling" authors="Kuan-Wei Huang, Kuang-Da Wang, Wei-Yao Wang, Ping-Chun Hsieh" links=links %}
+
+{% include paper.html selected="false" badge="ICLR 2027" title="Generating Visual Sounds The Hard Way" authors="Kan Jen Cheng, Tingle Li, Yisi Liu, Christian Simon, Zhi Zhong, Koichi Saito, Wei-Yao Wang, Takashi Shibuya, Shusuke Takahashi, Yuki Mitsufuji, Gopala Anumanchipalli" links=links %}
 
 {% capture links %}<a class="paper-link-btn" href="https://arxiv.org/abs/2608.27044">paper</a> <a class="paper-link-btn" href="https://wywywang.github.io/omniue-demo/">website</a>{% endcapture %}
 {% include paper.html badge="NeurIPS 2026" title="Omni-Interactive Universal Embedder" url="https://arxiv.org/abs/2608.27044" authors="Wei-Yao Wang, Kazuya Tateishi, Shuyang Cui, Christian Simon, Takashi Shibuya, Shusuke Takahashi, Yuki Mitsufuji" links=links %}
